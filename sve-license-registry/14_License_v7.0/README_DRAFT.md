@@ -22,4 +22,6 @@ A proposal by Dr. Artiom Kovnatsky, dated 26 December 2026, for discussion. **Op
 6. **Unchanged for people:** share-alike, openness, reproducibility, negative results, good fruits, access for everyone, mutual audit.
 7. **New versions** come from the Author or from at least two people he has named. Nobody can change the principles (§13.5).
 
+**Ideas and objections are welcome** as issues at https://codeberg.org/skovnats/sve-archive. The Author aims to sign around 20 March 2027, or earlier if there is a need. The text cannot start before 26 March 2027 (§15.7).
+
 Points marked `[OPEN: …]` in the text are not decided. Review by a lawyer is still outstanding.
