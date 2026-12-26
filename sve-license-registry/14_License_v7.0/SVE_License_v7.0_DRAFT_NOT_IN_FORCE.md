@@ -23,7 +23,7 @@ Text in `[OPEN: …]` marks a point that the Author has not yet decided. It must
 
 - **People only.** Any person may use, change, share and sell what is built on the Corpus. No company, state or other legal entity can hold a license or run a product, anywhere. An organization can become a customer only after its country and a named person have met the conditions of §6.9.16. No country has met them today.
 - **Earn, and pay your taxes.** People may live from their work with the Corpus. They pay the taxes that the law of their country asks for. *"Render to Caesar the things that are Caesar's, and to God the things that are God's"* (Matthew 22:21).
-- **Easy for people.** No permission, no fee, no registration, no report. An honest mistake that you correct is not a breach.
+- **Easy for people.** No permission, no fee, no registration, no report. There is always a chance to put a breach right within 44 + 1 days, except for harm to children and other defenceless people.
 - **Closed to machines of organizations.** Training, embeddings, retrieval, rewriting by AI or "only storing" by an organization is use, even if no human ever looks at it.
 - **Nobody owes the Author anything.** A share of proven benefit is an offer. It applies only between people who agree to it in writing.
 - **Share-alike.** What you build on the Corpus and pass on stays under this License, open as a whole.
@@ -50,7 +50,7 @@ It can take effect only under §0.1.
 
 - (a) the Author, or the group under §15.2, has signed the final text with qualified electronic signatures;
 - (b) the signed text names itself final and states its Effective Date;
-- (c) §15 was followed, and the signed text has been public at a Registry location for at least 30 days before that date;
+- (c) §15 was followed, and the signed text has been public at a Registry location for at least 30 days before that date, or 7 days in the case of §15.7;
 - (d) the Author has not withdrawn or vetoed it before that date.
 
 Nobody else may issue a version, whatever title they hold. In case of doubt the last version that validly took effect stays in force. If nobody can issue a version, the License, the Registry and its mirrors simply go on.
@@ -267,7 +267,13 @@ No payment, consent or transparency cures such a use.
 
 **6.7 No lesser version.** If §6 cannot be enforced somewhere, no weaker rule takes its place (§14).
 
-**6.8 Consequence.** A deliberate breach of §6.1 or §6.2 ends all rights at once and for good.
+**6.8 What is not forgiven.** Whoever uses the Corpus on purpose to harm children or other innocent people who cannot defend themselves loses all rights at once and for good. There is no period to put it right. This always includes
+
+- (a) killing innocent people, and building or running what is made for it (§6.1(a) and (e));
+- (b) any abuse or exploitation of children (§6.1(d));
+- (c) mass surveillance, repression or secret manipulation (§6.1(b) and (c)) when it is aimed at children or at people who cannot defend themselves, for example the sick, the old, prisoners or refugees.
+
+For every other breach, including other cases of §6.1(b) and (c) and a refusal under §6.2, §8.5 gives a chance. A mistake without intent is not covered by this section.
 
 **6.9 Countries.** This part is a public measure of equality by birth. It never takes away anyone's right to use, to offer or to earn.
 
@@ -345,7 +351,7 @@ Hidden influence, dark patterns, designs that create compulsion, secret profilin
 
 **7.3 No exclusive rights.** A Recipient does not apply for a patent, utility model, design, trade mark, plant variety or other exclusive right over an Artifact, a Derivative or a method taken from them, and does not help or finance anyone who does. If such a right arises anyway, its holder licenses it to every person free of charge and permanently, or gives it up. Protecting one's own business name is allowed.
 
-**7.4 Loss of rights.** Whoever breaks §7.3, or starts, finances or directs a claim from such a right against the use of the Corpus by people, loses the rights under §3 with the first step and not only after a judgment. A claim through a subsidiary, a buyer or a patent holding company counts as their own. Defending oneself is allowed. A person who withdraws the application or claim within 30 days after notice keeps their rights.
+**7.4 Loss of rights.** Whoever breaks §7.3, or starts, finances or directs a claim from such a right against the use of the Corpus by people, loses the rights under §3 with the first step and not only after a judgment. A claim through a subsidiary, a buyer or a patent holding company counts as their own. Defending oneself is allowed. A person who withdraws the application or claim within the period of §8.5 keeps their rights.
 
 **7.5 Honest dispute.** Anyone may question a date, an authorship or the validity of a patent with facts. Whoever does so in bad faith while using the Corpus, for example by hiding their own knowledge of an earlier publication, breaches §8.4.
 
@@ -377,8 +383,8 @@ Hidden influence, dark patterns, designs that create compulsion, secret profilin
 
 **8.5 Ending of rights.**
 
-- (a) A breach that is not deliberate is cured if it is remedied within 30 days after a notice that explains it in plain words. A person who needs more time and says why gets 30 days more. A cured breach costs nothing and is not published. Whoever reports their own mistake first is presumed honest.
-- (b) A deliberate breach, or a repeated breach of the same kind, ends the rights under §3 at once.
+- (a) *Always a chance.* A person who breaks this License stops the breach at once and has 44 + 1 days to put it right. The period runs from the day on which they learn of the breach or receive a notice that explains it in plain words. This holds for every breach by a person, also a repeated one, except those named in §6.8.
+- (b) If they put it right, they keep their rights. If the mistake was honest, this costs nothing and is not published. If they do not stop or do not put it right in time, the rights under §3 end automatically.
 - (c) Except in the cases of §6.8, rights can be restored under Appendix F §4, after full disclosure and compensation of those harmed.
 - (d) A breach may be published only after it is proven or admitted, truthfully and within the law.
 
@@ -529,6 +535,14 @@ Neither can change the principles in §13.5.
 **15.5 Small corrections** that change no right or duty need 30 days of public notice instead of steps 2 and 5.
 
 **15.6 Identity.** Identity documents, personal codes and electronic identity certificates are never published by the project.
+
+**15.7 Early signature in need.** The Author may sign before the discussion has ended if a real need requires it.
+
+- (a) *Need* means a concrete danger to the life, health, freedom or capacity of the Author, to the Registry or the signing keys, or to people, or a concrete attempt to close, patent or seize the Corpus, or a new law or ruling that opens a gap. Impatience is not a need. In the last 14 days of the discussion no reason is required, but then the 30 days of step 5 apply in full.
+- (b) The Author states the reason publicly in one or two sentences. Private details may be left out.
+- (c) *Signature is not start.* The signed text names its Effective Date. This date is at least 90 days after the text was first published as a proposal and at least 7 days after the signed text was published. Until then the earlier version applies.
+- (d) Comments stay welcome until the Effective Date and after it. Until that date the Author may withdraw the text because of a comment. Later comments go into the next version.
+- (e) Need never allows a change to the principles in §13.5, and only the Author can use this section.
 
 ---
 
