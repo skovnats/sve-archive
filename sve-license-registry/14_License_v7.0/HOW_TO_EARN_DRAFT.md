@@ -40,7 +40,7 @@ Customers, prices, income, contracts, private notes and plans (§4.10). Open is 
 
 ## If you make a mistake
 
-Correct it within 30 days after someone tells you, or ask for 30 days more. Then it costs nothing and is not published (§8.5). If a customer lied about being a person, you are not in breach (§2.10). If a court or an authority forces you, you are not in breach (§2.11).
+Stop it at once and put it right within 44 + 1 days after you learn of it. Then you keep all your rights, and an honest mistake costs nothing (§8.5). Only harm done on purpose to children and other defenceless people is not forgiven (§6.8). If a customer lied about being a person, you are not in breach (§2.10). If a court or an authority forces you, you are not in breach (§2.11).
 
 ## Good to know
 
