@@ -30,7 +30,7 @@ while IFS= read -r -d '' file; do
         count=$((count + 1))
         echo "  [$count] $file"
     fi
-done < <(git ls-files --others --modified --deleted --exclude-standard -z)
+done < <(git ls-files --others --modified --exclude-standard -z)
 echo "--> Новых коммитов: $count"
 
 # 3. Флаги (по умолчанию пуш во все зеркала)
