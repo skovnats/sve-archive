@@ -10,6 +10,8 @@
 | Institutions as customers | Possible once the country has made a commitment and a named person answers (§6.9.16). A separate test from equality by birth | The same rule stays (§6.9.16). No country meets it today |
 | Hosting and payments | Not regulated for third-party services | Non-commercial first. Commercial services are only tolerated as a pipe (§2.7) |
 | Transition for entities | 90 days on a change of status (§6.9.9) | None (§13.3) |
+| Putting a breach right | 30 days for patents and enclosure, not on repeat (§7). No chance after a breach of §6.1 or §6.2 (§6.8) | Always a chance, 44 + 1 days (§8.5). Never for harm done on purpose to children and other defenceless people (§6.8) |
+| Early signature | The comment period runs from signature to the Effective Date (§0.1) | The Author may sign early in a real need. The start stays at least 90 days after publication (§15.7) |
 | New versions | 67 % of the Veche and the Custodian (v4.0 §10), the Author until then | The Author, or at least two people. They cannot change the principles (§13.5, §15) |
 | Share for the Author | "Owed" on the tiers of Appendix B (§10) | Nobody owes anything. An offer for those who want it (§10.5, §10.6) |
 | Price and tax | A price only if the sale creates no tax for an UNKNOWN country (§6.9.14(c), §6.9.15(c)) | People may earn everywhere and pay their taxes by law (§§10.1 to 10.4) |
@@ -20,6 +22,7 @@
 
 - Order and exact limits of the services in §2.7.
 - Free use by genuine non-profits, without any Machine Use (§6.9.14, from v6.0 §6.9.14(b)).
+- The exact list in §6.8, stopping a breach at once (§8.5), and what counts as a need (§15.7).
 - The base of the 10 % in §6.9.16, because no share is owed any more, and the real-seat rule.
 - Self-employed people and sole traders stay natural persons. A single-member company does not (§1.0).
 - People may work together and share income without a company (§2.6).
@@ -28,7 +31,7 @@
 - Reduced prices for people in need (§6.2).
 - The money rule for UNKNOWN countries now covers only voluntary payments to governments (§6.9.6). The status itself has little practical effect left. The Author may keep §6.9 as a public measure or shorten it.
 - Protection around the two people in §15.2: named in advance, independent, public notice, the Author's veto. The closed list in §13.5.
-- **Easier for people:** one question to the buyer (§2.10), publish only what exists and within 30 days (§4.2), what stays private (§4.10), free cure of honest mistakes (§8.5), no audits as a tool of competitors (§8.3(i)), protection when an authority forces a person (§2.11), five steps to earn (§10.7).
+- **Easier for people:** one question to the buyer (§2.10), publish only what exists and within 30 days (§4.2), what stays private (§4.10), free correction of honest mistakes (§8.5), no audits as a tool of competitors (§8.3(i)), protection when an authority forces a person (§2.11), five steps to earn (§10.7).
 - **Harder for organizations:** Machine Use (§1.0, §4.5), keeping copies (§2.2(d)), acting through others (§2.2(e)), no right from buying or seizing a copy (§1.3), no cure period (§8.8), no right by settlement (§0.7).
 - **AI and reading:** v6.0 §4.8 leaves reading and indexing free. The draft keeps this for people and for public search, and separates Machine Use from it (§4.8).
 - **Patents and names** (§7): no patents, designs or trade marks on the Corpus, peace among people, loss of rights with the first step.
@@ -53,7 +56,7 @@
 | Bunker Mode could be claimed afterwards by anyone who was caught | §4.9(c): not for work offered to others, and evidence is needed |
 | Nobody was named to carry out an audit | §8.3(b) |
 | Audits as a weapon, or as a threat against whistleblowers | §8.3(c) to (g) |
-| Enclosure ended rights at once (§5), but could be cured within 30 days (§7) | §8.5 |
+| Enclosure ended rights at once (§5), but could be cured within 30 days (§7) | One rule for all: §8.5 |
 | Fallback to AGPL or CC BY-SA would let entities in and remove the limits | §12 |
 | No definitions | §1.0 |
 | No rule for people who received copies from someone in breach | §3.2, §3.3 |
