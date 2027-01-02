@@ -4,7 +4,7 @@
 **Author:** Artiom Kovnatsky · ORCID [0009-0002-1230-1639](https://orcid.org/0009-0002-1230-1639)  · [OpenAlex](https://openalex.org/authors/A5038602183) · Independent Researcher  
 **Archive edition:** 1.0 · 2026-12-21 · source: Zenodo backup of **26 November 2026**
 
-**🌐 [sve-t.com](https://sve-t.com/)** · **💬 [Ask the archive (NotebookLM)](https://notebook.google.com/notebook/d918f78f-dbed-48d4-aa72-5ff717127a44)** · **⚖️ [License v6.0](https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry)**  
+**🌐 [sve-t.com](https://sve-t.com/)** · **💬 [Ask the archive (NotebookLM)](https://notebook.google.com/notebook/d918f78f-dbed-48d4-aa72-5ff717127a44)** · **⚖️ [License v7.0](https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry)**  
 💻 Code: sve-t on [Gitea](https://gitea.com/skovnats/sve-t) and [Hugging Face](https://huggingface.co/skovnats/sve-t) · 💬 Questions to the author: chat on [sve-t.com](https://sve-t.com/)
 
 > **Why this archive exists.** All works below were published on Zenodo (community `zenodo.org/communities/sve`) between **31 Dec 2025 and 27 Nov 2026**. On **19 Dec 2026** the author's Zenodo account was suspended and nearly all records became inaccessible. An appeal has been filed with Zenodo support; the correspondence will be published openly at: [zenodo-case](https://codeberg.org/skovnats/SVE-Systemic-Verification-Engineering/src/branch/master/Community/zenodo/zenodo-case).
@@ -102,20 +102,21 @@ Cite **this archive** and name the work. Add its original DOI (listed in each wo
 
 ### License
 
-From **22 Dec 2026, 21:22 CET** the **SVE Meta-License v6.0** (with all addenda) applies to the whole corpus; until then v5.5. Rights already granted under earlier licenses (including CC-BY 4.0) are unaffected.
+Since **2 January 2027, 11:06 CET** the **SVE License v7.0** applies to the whole corpus. It contains v6.0 with all addenda word for word and adds eleven rules; a § below is a § of v6.0. Adaptations are possible until 22 March 2027, 22:22 CET. Rights already granted under earlier licenses (including CC-BY 4.0) are unaffected.
 
 **In short** (the signed text decides, this summary has no legal force):
 
-- **Share-alike.** Use, change, share and sell without asking (§3). Whatever you build on it and pass on stays under the same license (§4.1).
+- **Share-alike.** Every person may use, change and share it free, without asking (§3; v7.0, rule 2). Whatever you build on it and pass on stays under the same license (§4.1).
 - **Open.** The whole work stays open, not just a part of it (§4.2, §5). This includes AI models trained on it (§4.5).
 - **Reproducible, negative results included.** Publish your research method and all results, also the failed ones (§9.2). Do not withhold what others need to reproduce a claimed result (§9.3).
 - **Good fruits.** The results must do good (§8.1, §8.2). On suspicion anyone may start an audit, but whoever starts it passes through the same audit first or at the same time, never after (§8.3).
-- **Money.** Commercial use needs no permission. **The Author's position: nobody owes him anything.** A percentage of proven benefit (gains, savings and the like) is only an option he proposes, for those who want it, and the parties agree on it freely. The license and ethics rules apply either way. *Note on the signed text:* §10 still words the share as an obligation, on the tiers of Appendix B (11 to 44 % of verified value). A clarification is in preparation.
+- **Money.** SVE itself is given free, and a person's work is paid: the Author has no part in that pay (v7.0, rule 5). On sales of products made from SVE the share of §10 stays owed, but it falls due only when the Custodian has announced, in a signed notice, a fund that may lawfully receive it (v7.0, rule 10).
 - **Taxes today.** No country has passed the equality test yet: all 193 are UNKNOWN (§6.9.11). So a sale under the license may carry a price only if it creates no tax for such a country. Otherwise the product is given free of charge, or that paid feature is offered to nobody there (§6.9.14(c), §6.9.15(c)). No revenue share, royalty or profit may be sent there either (§6.9.6). The license limits the sale, not the country's tax law: ordinary wages are allowed (§6.9.6), and a person's own income tax is untouched (§6.9.15(c)).
 - **If a country restricts access.** People keep free personal access everywhere, whatever their country does (§6.9.1, §6.9.18). Governments and companies have no rights by default (§6.9.19). Whoever cannot lawfully serve everyone must withdraw the product for everyone (§6.3). Where the access rule cannot be enforced at all, the license is void in that country as a last resort, and no fallback license replaces it (§6.7, §14).
-- **Who and for whom.** Only a natural person can be a licensee (§2.1). Companies may not operate products on it for now (§6.9.15). What you offer must be open to everyone on the same terms (§6.2). Autonomous weapons, mass surveillance, large-scale manipulation and exploitation of minors are never allowed (§6.1).
+- **No patents** by anyone, the Author included (§7; v7.0, rule 4).
+- **Who and for whom.** Only a natural person can be a licensee (§2.1). Companies and states hold no right; they may pay a person for labour (v7.0, rules 2 and 5). What you offer must be open to everyone on the same terms (§6.2). Autonomous weapons, mass surveillance, large-scale manipulation and exploitation of minors are never allowed (§6.1).
 
-Public copies: [License v6.0](https://archive.org/details/sve-meta-license-v-6-0) and its [Public Comment Supplement](https://archive.org/details/sve-meta-license-v-6-0-public-comment-supplement) on the Internet Archive. Earlier versions: [v5.5](https://archive.org/details/sve-meta-license-v-5-5) · [v5.0](https://archive.org/details/sve-meta-license-v-5-0) · [v4.0](https://archive.org/details/sve-v4.0) · [v1.3](https://archive.org/details/sve_public_license_v1.3). Also: [Unicorns Patch](https://archive.org/details/archive-SVE-Unicorns-Patch-v1.0) · [Manifesto Addendum I](https://archive.org/details/sve-manifesto-addendum-i-open-door-principle).
+Public copies: [**License v7.0**](https://archive.org/details/sve-meta-license-v-7-0), [License v6.0](https://archive.org/details/sve-meta-license-v-6-0) and its [Public Comment Supplement](https://archive.org/details/sve-meta-license-v-6-0-public-comment-supplement) on the Internet Archive. Earlier versions: [v5.5](https://archive.org/details/sve-meta-license-v-5-5) · [v5.0](https://archive.org/details/sve-meta-license-v-5-0) · [v4.0](https://archive.org/details/sve-v4.0) · [v1.3](https://archive.org/details/sve_public_license_v1.3). Also: [Unicorns Patch](https://archive.org/details/archive-SVE-Unicorns-Patch-v1.0) · [Manifesto Addendum I](https://archive.org/details/sve-manifesto-addendum-i-open-door-principle).
 
 See [LICENSE.md](LICENSE.md) and the [license registry](https://codeberg.org/skovnats/sve-archive/src/branch/master/sve-license-registry).
 

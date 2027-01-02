@@ -1,7 +1,7 @@
 # SVE prior art: hardware and computing, all versions
 
 **Author:** Dr. Artiom Kovnatsky · ORCID [0009-0002-1230-1639](https://orcid.org/0009-0002-1230-1639) · Files prepared with an AI assistant
-**Edition:** 2027-01-02 · **License:** SVE License v7.0 from the day it is signed and in force; until then v6.0 · **No patents:** everything here is published openly so that nobody can close it
+**Edition:** 2027-01-02 · **License:** SVE License v7.0 since 2 January 2027, 11:06 CET · **No patents:** everything here is published openly so that nobody can close it
 
 This folder is a technical disclosure for researchers, patent examiners and courts. It holds every version of the hardware and computing designs made in the S.V.E. project: specifications, drawings, chip and board layouts, source code, calculations and test results, including ideas that failed.
 
@@ -64,7 +64,7 @@ python3 SVE-prior-art/verify.py
 
 ## License
 
-By the author's decision of 2027-01-02, this folder and everything in the archive is under **SVE License v7.0** from the day v7.0 is signed and in force. Its text is still a [draft](https://gitea.com/skovnats/sve-archive/src/branch/master/sve-license-registry/14_License_v7.0). Until that day **SVE License v6.0** applies; its text is in the archive as `LICENSE_SVE-6.0.txt`. This replaces the phrase "until 22 March 2027" in some of the packages, which are kept unchanged.
+By the author's decision of 2027-01-02, this folder and everything in the archive is under **SVE License v7.0** since 2 January 2027, 11:06 CET ([signed text](https://gitea.com/skovnats/sve-archive/src/branch/master/sve-license-registry/14_License_v7.0)). Before that **SVE License v6.0** applied; its text is in the archive as `LICENSE_SVE-6.0.txt`. This replaces the phrase "until 22 March 2027" in some of the packages, which are kept unchanged.
 
 G01 and G02 were first published under earlier SVE licenses. Rights already granted remain.
 
@@ -84,4 +84,4 @@ The 68 research works themselves are in the [SVE Research Archive](https://codeb
 
 ## Кратко по-русски
 
-Здесь все версии наших разработок по железу и вычислениям в одном архиве: домашний умножитель на свете, домашний компьютер, прототипы v3.0 и v3.30, машина ADAM от v1.0 до v4.4 и ранние препринты ADAM. Внутри спецификации, чертежи, платы, топология чипов, код и расчёты. Физически ничего не собрано и не измерено. Всё открыто, патентов нет. Лицензия: SVE v7.0 со дня её подписания и вступления в силу, до этого действует v6.0. Полные описания идей: [`DISCLOSURES.md`](DISCLOSURES.md).
+Здесь все версии наших разработок по железу и вычислениям в одном архиве: домашний умножитель на свете, домашний компьютер, прототипы v3.0 и v3.30, машина ADAM от v1.0 до v4.4 и ранние препринты ADAM. Внутри спецификации, чертежи, платы, топология чипов, код и расчёты. Физически ничего не собрано и не измерено. Всё открыто, патентов нет. Лицензия: SVE v7.0, действует с 2 января 2027 года. Полные описания идей: [`DISCLOSURES.md`](DISCLOSURES.md).

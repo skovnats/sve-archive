@@ -24,7 +24,7 @@ Systemic Verification Engineering; SVE; AI alignment; AI safety; LLM auditing; C
 | Version | 1.0 |
 | Language | English (some files also in Russian and German) |
 | Dates | Created 2025-12-31 / 2026-12-18 · Collected (backup) 2026-11-26 |
-| License | Other: SVE Meta-License v6.0 from 2026-12-22 21:22 CET (v5.5 before); see LICENSE.md |
+| License | Other: SVE License v7.0 from 2027-01-02 11:06 CET (v6.0 from 2026-12-22, v5.5 before); see LICENSE.md |
 | Related identifiers | `RELATED_IDENTIFIERS.csv`: 68 original concept DOIs, relation **HasPart**. Add the prior-art manifest URL with relation **IsSupplementedBy**. |
 | Funding | none |
 

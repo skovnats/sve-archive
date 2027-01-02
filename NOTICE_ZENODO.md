@@ -11,6 +11,7 @@
 | 2026-12-20 | Prior-art manifest published with checksums and OpenTimestamps proofs (see `prior-art/`) |
 | 2026-12-21 | This archive (Edition 1.0) |
 | 2026-12-22 21:22 CET | SVE Meta-License v6.0 applies to the entire corpus |
+| 2027-01-02 11:06 CET | SVE License v7.0 applies to the entire corpus |
 
 **Appeal.** An appeal has been filed with Zenodo support. The correspondence will be published openly at: `<APPEAL_URL>`
 
