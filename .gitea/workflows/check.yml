@@ -1,0 +1,21 @@
+# SVE License v7.0 · SPDX-License-Identifier: LicenseRef-SVE-7.0 · Based on SVE by Dr. Artiom Kovnatsky · https://sve.systems
+name: Archive
+on:
+  push:
+    branches: [master]
+  workflow_dispatch: {}  # not run for outside pull requests: runners are ours
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: https://gitea.com/actions/checkout@v4
+      - name: Checksums of every work
+        run: |
+          sha256sum -c --quiet SHA256SUMS.txt
+          sha256sum -c --quiet SHA256SUMS-prior-art.txt
+      - name: Prior art
+        run: cd prior-art && sha256sum -c --quiet SHA256SUMS.txt
+      - name: License registry - hashes, signatures, timestamps, links
+        run: python3 sve-license-registry/tools/verify.py
