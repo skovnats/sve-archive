@@ -1,0 +1,2 @@
+# Signed and timestamped files: git must never change a byte.
+* -text

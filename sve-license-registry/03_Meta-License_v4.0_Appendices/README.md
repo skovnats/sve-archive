@@ -1,6 +1,6 @@
 # Meta-License v4.0 Appendices A–G — v2.0 (appendices)
 
-**Status on 2026-12-25: in use through v6.0.** Effective Date: 2026-04-01 (text).
+**Status on 2027-01-02: in use through v7.0.** Effective Date: 2026-04-01 (text).
 
 ## What it is
 

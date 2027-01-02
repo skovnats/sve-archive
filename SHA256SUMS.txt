@@ -1,4 +1,4 @@
-5f8f7338b15ab14d5e59378e1797e6a0cfccde23c2dd9584f33c0b974d113208  ./AUTHOR_STATEMENT.md
+b0c9311ff4ca4738bcd8fff033e1b7282e2994f1cbd9343995606c8781b2970b  ./AUTHOR_STATEMENT.md
 476ce286df2b544fff486e33365ea5cdcd316c3d3cb35532445fc56096e8559a  ./CATALOG.csv
 113cd365741a94ae86b07308f4de04a082cd5438aaf8cec26b0611269f9b36c0  ./CATALOG.md
 bdd19636e2640ce697cb34544dd41e57fde580557818dd153e07d05dbd5aad7b  ./CITATION.cff
@@ -187,10 +187,10 @@ fb4307a4603a7de6dc1dbda2e6ffe7050ced0450073f949f7ab8660a680f4be2  ./works/B_AI-A
 8e94590c872cf814b9e87e194a2a2bafc4180fd9cb08749650ff8eef1925dae5  ./works/B_AI-Alignment/B02_VKB-Training_Hallucination-Reduction/zenodo-original/19456717_v0.6_metadata.json
 cc32426672552cc6bf8db2757d9072cd50d6dbc34cc195c3afe5b1a5f902252a  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs_v1.0.pdf
 6c788267b986a63e8638f85a6db53107c23bea6d433be1f128dfb3ed7e150cd6  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/README.md
-32b12752345aa9cfcc22c9353516ff8b66daa7ef94a8665dffb439ac8a76f924  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999A1_18787218/B03_v0.999A1_Method_Cauchy_Gödel_Socrates.pdf
-d1f408604b4fe791052f0b6a24727cee52b484552fb1f0e20e0dbb4f7cca7240  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999A_18786422/B03_v0.999A_Method_Cauchy_Gödel_Socrates.pdf
-128b4c7a45f04ca12fa9878404095de9b9d06fef6324b272cdd41bb5c673b55a  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999_18785078/B03_v0.999_Method_Cauchy_Gödel_Socrates.pdf
-bbe61f188f98f4bb63b583908861994e4df5161cbbfedffe3255382f48ebab5f  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.99_18784216/B03_v0.99_Method_Cauchy_Gödel_Socrates.pdf
+32b12752345aa9cfcc22c9353516ff8b66daa7ef94a8665dffb439ac8a76f924  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999A1_18787218/B03_v0.999A1_Method_Cauchy_Gödel_Socrates.pdf
+d1f408604b4fe791052f0b6a24727cee52b484552fb1f0e20e0dbb4f7cca7240  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999A_18786422/B03_v0.999A_Method_Cauchy_Gödel_Socrates.pdf
+128b4c7a45f04ca12fa9878404095de9b9d06fef6324b272cdd41bb5c673b55a  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.999_18785078/B03_v0.999_Method_Cauchy_Gödel_Socrates.pdf
+bbe61f188f98f4bb63b583908861994e4df5161cbbfedffe3255382f48ebab5f  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/earlier-versions/v0.99_18784216/B03_v0.99_Method_Cauchy_Gödel_Socrates.pdf
 96d8f66c31d0494131b2f888502cf95bd7262af9b13e3bd0f3c2e37b9826d68f  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/zenodo-original/18776173_v0.9_description.md
 84c4e5b0a4f0742319c8a9a3a5eadd226931d8efc2721a7884d2d7a0137bea79  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/zenodo-original/18776173_v0.9_metadata.json
 8cbfbf5245a8b02d57ee1f48c93edbd27d424625c49bc70b71bf41864c3a86e3  ./works/B_AI-Alignment/B03_CGS-Method_Recursive-Logical-Auditing-of-LLMs/zenodo-original/18784216_v0.99_description.md

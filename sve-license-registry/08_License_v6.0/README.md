@@ -1,10 +1,10 @@
 # SVE License — v6.0
 
-**Status on 2026-12-25: OPERATIVE.** Effective Date: 2026-12-22 21:22 CET (§0.1).
+**Status on 2027-01-02: carried into v7.0, superseded since 2027-01-02 10:06 UTC.** Effective Date: 2026-12-22 21:22 CET (§0.1).
 
 ## What it is
 
-The current SVE license. **Only a natural person can be a licensee** (§2.1). A legal entity cannot hold, receive or exercise rights under it. An entity may operate a product only through a named natural person who accepts the license personally and is liable without limit (§2.2). That route is suspended while no jurisdiction is TRUE (§6.9.15(a)).
+The SVE license from 22 December 2026 to 2 January 2027. [v7.0](../14_License_v7.0/README.md), in force now, contains it word for word and adds eleven rules, which come first. **Only a natural person can be a licensee** (§2.1). A legal entity cannot hold, receive or exercise rights under it. An entity may operate a product only through a named natural person who accepts the license personally and is liable without limit (§2.2). That route is suspended while no jurisdiction is TRUE (§6.9.15(a)).
 
 Replaces v5.5 (§0.1). Relies on the v4.0 Core Principles and Appendices and on the Unicorns Patch (§11).
 

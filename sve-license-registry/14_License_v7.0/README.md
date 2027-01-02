@@ -1,4 +1,4 @@
-**Signed on 2 January 2027, 09:52 UTC**, by Dr. Artiom Kovnatsky with a qualified electronic signature. It takes effect with its first publication. Until then [SVE License v6.0](https://archive.org/details/sve-meta-license-v-6-0) applies. [Files and verification](#files-and-verification)
+**Status on 2027-01-02: OPERATIVE, in force since 2 January 2027, 10:06 UTC (11:06 CET), its first publication.** Signed on 2 January 2027, 09:52 UTC, by Dr. Artiom Kovnatsky with a qualified electronic signature. It contains [v6.0](../08_License_v6.0/README.md) word for word. [Files and verification](#files-and-verification)
 
 ---
 
